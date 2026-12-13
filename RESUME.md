@@ -44,3 +44,6 @@ Author explicitly authorized this repository to be public. The nine ZIPs passed 
 
 ## EW-010 checkpoint
 E06a executed finite-state simulation: four objects, five access traces, two budgets, four policies (40 runs). Every run replayed on true feasible graph, protected U never discarded, exact DP equals two endpoint-pair enumerations, infeasible request refused. Costs illustrative not measured; source and full traces in experiments/e06a.js and results/e06a-model.json. See results/E06a-report.md. Historical raw files still pending transfer. Next E06b empirical calibration and uncertainty sensitivity; then E07 crash/durability. No Codex, no real user data changes.
+
+## Historical recovery verified
+Full nine-round import ZIP on GitHub; all 36 non-ZIP members (35 cumulative workspace files plus manifest) restored and matched exact Git blob hashes. Nine original ZIP snapshots are intact within import bundle. EW-010 remains current. No Codex. Next EW-011/E06b.

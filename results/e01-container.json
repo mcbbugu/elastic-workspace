@@ -1,0 +1,650 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "zlib": "1.3.1",
+    "cpu_count": 5,
+    "temp_free_bytes": 32029929472
+  },
+  "scope": "Python runtime files and generated controls; not author Mac; 3 warm repeated trials, per-file compression",
+  "metrics_note": "allocated bytes = st_blocks*512 for files only; excludes metadata and external storage; wall and process CPU include file reads/writes plus codec and hash verification on restore; physical SSD writes and energy unknown",
+  "rows": [
+    {
+      "category": "python_source",
+      "codec": "gzip6",
+      "files": 64,
+      "source_bytes": 1731618,
+      "source_allocated_bytes": 1855488,
+      "trials": [
+        {
+          "fold_ms": 54.53261799999609,
+          "fold_cpu_ms": 54.25951399999995,
+          "restore_ms": 19.962046000003397,
+          "restore_cpu_ms": 19.966366000000015,
+          "packed_bytes": 438414,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 50.514632999991704,
+          "fold_cpu_ms": 50.304950000000126,
+          "restore_ms": 14.577640999988262,
+          "restore_cpu_ms": 14.579438999999805,
+          "packed_bytes": 438414,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 50.93754000000672,
+          "fold_cpu_ms": 50.81943200000016,
+          "restore_ms": 17.313893999997276,
+          "restore_cpu_ms": 17.316902999999996,
+          "packed_bytes": 438414,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        }
+      ],
+      "median": {
+        "fold_ms": 50.93754000000672,
+        "fold_cpu_ms": 50.81943200000016,
+        "restore_ms": 17.313893999997276,
+        "restore_cpu_ms": 17.316902999999996,
+        "packed_bytes": 438414,
+        "packed_allocated_bytes": 585728,
+        "restored_allocated_bytes": 1855488,
+        "bytes_verified": 1731618,
+        "file_hashes_verified": 64
+      }
+    },
+    {
+      "category": "python_source",
+      "codec": "xz3",
+      "files": 64,
+      "source_bytes": 1731618,
+      "source_allocated_bytes": 1855488,
+      "trials": [
+        {
+          "fold_ms": 113.15862700000423,
+          "fold_cpu_ms": 112.83036499999999,
+          "restore_ms": 29.24118100000328,
+          "restore_cpu_ms": 29.243632999999882,
+          "packed_bytes": 432232,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 98.10604999999839,
+          "fold_cpu_ms": 98.02679499999999,
+          "restore_ms": 23.063419999999724,
+          "restore_cpu_ms": 23.065815000000043,
+          "packed_bytes": 432232,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 98.38837600000261,
+          "fold_cpu_ms": 97.96279100000005,
+          "restore_ms": 22.02293599999905,
+          "restore_cpu_ms": 22.026386000000286,
+          "packed_bytes": 432232,
+          "packed_allocated_bytes": 585728,
+          "restored_allocated_bytes": 1855488,
+          "bytes_verified": 1731618,
+          "file_hashes_verified": 64
+        }
+      ],
+      "median": {
+        "fold_ms": 98.38837600000261,
+        "fold_cpu_ms": 98.02679499999999,
+        "restore_ms": 23.063419999999724,
+        "restore_cpu_ms": 23.065815000000043,
+        "packed_bytes": 432232,
+        "packed_allocated_bytes": 585728,
+        "restored_allocated_bytes": 1855488,
+        "bytes_verified": 1731618,
+        "file_hashes_verified": 64
+      }
+    },
+    {
+      "category": "compiled_bytecode",
+      "codec": "gzip6",
+      "files": 64,
+      "source_bytes": 1925957,
+      "source_allocated_bytes": 2048000,
+      "trials": [
+        {
+          "fold_ms": 66.05340400000159,
+          "fold_cpu_ms": 65.88089599999991,
+          "restore_ms": 18.762064000000578,
+          "restore_cpu_ms": 18.763794000000278,
+          "packed_bytes": 788560,
+          "packed_allocated_bytes": 913408,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 62.536997000009364,
+          "fold_cpu_ms": 62.4383260000001,
+          "restore_ms": 16.35999500000196,
+          "restore_cpu_ms": 16.362578999999933,
+          "packed_bytes": 788560,
+          "packed_allocated_bytes": 913408,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 64.9532569999991,
+          "fold_cpu_ms": 64.70971000000026,
+          "restore_ms": 18.710075000001325,
+          "restore_cpu_ms": 18.71235800000015,
+          "packed_bytes": 788560,
+          "packed_allocated_bytes": 913408,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        }
+      ],
+      "median": {
+        "fold_ms": 64.9532569999991,
+        "fold_cpu_ms": 64.70971000000026,
+        "restore_ms": 18.710075000001325,
+        "restore_cpu_ms": 18.71235800000015,
+        "packed_bytes": 788560,
+        "packed_allocated_bytes": 913408,
+        "restored_allocated_bytes": 2048000,
+        "bytes_verified": 1925957,
+        "file_hashes_verified": 64
+      }
+    },
+    {
+      "category": "compiled_bytecode",
+      "codec": "xz3",
+      "files": 64,
+      "source_bytes": 1925957,
+      "source_allocated_bytes": 2048000,
+      "trials": [
+        {
+          "fold_ms": 124.21988799999895,
+          "fold_cpu_ms": 124.1031480000001,
+          "restore_ms": 30.51952600000618,
+          "restore_cpu_ms": 30.521725999999916,
+          "packed_bytes": 716528,
+          "packed_allocated_bytes": 847872,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 120.48578199998872,
+          "fold_cpu_ms": 120.22012700000006,
+          "restore_ms": 29.625568000000158,
+          "restore_cpu_ms": 29.62755099999992,
+          "packed_bytes": 716528,
+          "packed_allocated_bytes": 847872,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        },
+        {
+          "fold_ms": 134.58184699999265,
+          "fold_cpu_ms": 134.27092299999987,
+          "restore_ms": 28.563519000002202,
+          "restore_cpu_ms": 28.555404999999645,
+          "packed_bytes": 716528,
+          "packed_allocated_bytes": 847872,
+          "restored_allocated_bytes": 2048000,
+          "bytes_verified": 1925957,
+          "file_hashes_verified": 64
+        }
+      ],
+      "median": {
+        "fold_ms": 124.21988799999895,
+        "fold_cpu_ms": 124.1031480000001,
+        "restore_ms": 29.625568000000158,
+        "restore_cpu_ms": 29.62755099999992,
+        "packed_bytes": 716528,
+        "packed_allocated_bytes": 847872,
+        "restored_allocated_bytes": 2048000,
+        "bytes_verified": 1925957,
+        "file_hashes_verified": 64
+      }
+    },
+    {
+      "category": "native_extensions",
+      "codec": "gzip6",
+      "files": 48,
+      "source_bytes": 3600744,
+      "source_allocated_bytes": 3674112,
+      "trials": [
+        {
+          "fold_ms": 129.85469600000954,
+          "fold_cpu_ms": 129.74438199999972,
+          "restore_ms": 22.334053999998105,
+          "restore_cpu_ms": 22.336344999999813,
+          "packed_bytes": 1337262,
+          "packed_allocated_bytes": 1429504,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        },
+        {
+          "fold_ms": 123.92594499999632,
+          "fold_cpu_ms": 123.72105200000006,
+          "restore_ms": 20.34029099999657,
+          "restore_cpu_ms": 20.343204000000004,
+          "packed_bytes": 1337262,
+          "packed_allocated_bytes": 1429504,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        },
+        {
+          "fold_ms": 125.11163100001,
+          "fold_cpu_ms": 125.020637,
+          "restore_ms": 17.96899900000426,
+          "restore_cpu_ms": 17.970900999999984,
+          "packed_bytes": 1337262,
+          "packed_allocated_bytes": 1429504,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        }
+      ],
+      "median": {
+        "fold_ms": 125.11163100001,
+        "fold_cpu_ms": 125.020637,
+        "restore_ms": 20.34029099999657,
+        "restore_cpu_ms": 20.343204000000004,
+        "packed_bytes": 1337262,
+        "packed_allocated_bytes": 1429504,
+        "restored_allocated_bytes": 3674112,
+        "bytes_verified": 3600744,
+        "file_hashes_verified": 48
+      }
+    },
+    {
+      "category": "native_extensions",
+      "codec": "xz3",
+      "files": 48,
+      "source_bytes": 3600744,
+      "source_allocated_bytes": 3674112,
+      "trials": [
+        {
+          "fold_ms": 232.15634500000704,
+          "fold_cpu_ms": 231.90764200000035,
+          "restore_ms": 50.853106000005255,
+          "restore_cpu_ms": 50.85077800000004,
+          "packed_bytes": 1115052,
+          "packed_allocated_bytes": 1224704,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        },
+        {
+          "fold_ms": 262.3338150000052,
+          "fold_cpu_ms": 262.22938100000005,
+          "restore_ms": 58.51223400000549,
+          "restore_cpu_ms": 58.51480699999989,
+          "packed_bytes": 1115052,
+          "packed_allocated_bytes": 1224704,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        },
+        {
+          "fold_ms": 232.5446459999938,
+          "fold_cpu_ms": 232.4471749999999,
+          "restore_ms": 45.247732999996515,
+          "restore_cpu_ms": 45.24962400000021,
+          "packed_bytes": 1115052,
+          "packed_allocated_bytes": 1224704,
+          "restored_allocated_bytes": 3674112,
+          "bytes_verified": 3600744,
+          "file_hashes_verified": 48
+        }
+      ],
+      "median": {
+        "fold_ms": 232.5446459999938,
+        "fold_cpu_ms": 232.4471749999999,
+        "restore_ms": 50.853106000005255,
+        "restore_cpu_ms": 50.85077800000004,
+        "packed_bytes": 1115052,
+        "packed_allocated_bytes": 1224704,
+        "restored_allocated_bytes": 3674112,
+        "bytes_verified": 3600744,
+        "file_hashes_verified": 48
+      }
+    },
+    {
+      "category": "random_control",
+      "codec": "gzip6",
+      "files": 1,
+      "source_bytes": 1048576,
+      "source_allocated_bytes": 1048576,
+      "trials": [
+        {
+          "fold_ms": 23.545368999990046,
+          "fold_cpu_ms": 23.454080000000488,
+          "restore_ms": 1.4410910000037802,
+          "restore_cpu_ms": 1.4427670000003445,
+          "packed_bytes": 1048914,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 21.22841900001049,
+          "fold_cpu_ms": 21.2309580000003,
+          "restore_ms": 1.335302000001093,
+          "restore_cpu_ms": 1.3365690000002317,
+          "packed_bytes": 1048914,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 20.635697000003006,
+          "fold_cpu_ms": 20.637759999999616,
+          "restore_ms": 1.223892999988152,
+          "restore_cpu_ms": 1.2246739999994816,
+          "packed_bytes": 1048914,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 21.22841900001049,
+        "fold_cpu_ms": 21.2309580000003,
+        "restore_ms": 1.335302000001093,
+        "restore_cpu_ms": 1.3365690000002317,
+        "packed_bytes": 1048914,
+        "packed_allocated_bytes": 1052672,
+        "restored_allocated_bytes": 1048576,
+        "bytes_verified": 1048576,
+        "file_hashes_verified": 1
+      }
+    },
+    {
+      "category": "random_control",
+      "codec": "xz3",
+      "files": 1,
+      "source_bytes": 1048576,
+      "source_allocated_bytes": 1048576,
+      "trials": [
+        {
+          "fold_ms": 173.5469649999999,
+          "fold_cpu_ms": 173.29191600000016,
+          "restore_ms": 1.9121710000007397,
+          "restore_cpu_ms": 1.9140739999992107,
+          "packed_bytes": 1048688,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 181.4559299999985,
+          "fold_cpu_ms": 181.4486129999997,
+          "restore_ms": 1.5127679999977772,
+          "restore_cpu_ms": 1.5141319999996128,
+          "packed_bytes": 1048688,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 173.89920600000153,
+          "fold_cpu_ms": 173.89823300000006,
+          "restore_ms": 1.9018449999919085,
+          "restore_cpu_ms": 1.9044599999995526,
+          "packed_bytes": 1048688,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1048576,
+          "bytes_verified": 1048576,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 173.89920600000153,
+        "fold_cpu_ms": 173.89823300000006,
+        "restore_ms": 1.9018449999919085,
+        "restore_cpu_ms": 1.9044599999995526,
+        "packed_bytes": 1048688,
+        "packed_allocated_bytes": 1052672,
+        "restored_allocated_bytes": 1048576,
+        "bytes_verified": 1048576,
+        "file_hashes_verified": 1
+      }
+    },
+    {
+      "category": "precompressed_control",
+      "codec": "gzip6",
+      "files": 1,
+      "source_bytes": 1048914,
+      "source_allocated_bytes": 1052672,
+      "trials": [
+        {
+          "fold_ms": 22.976496999987717,
+          "fold_cpu_ms": 22.968898000000237,
+          "restore_ms": 2.343830000000935,
+          "restore_cpu_ms": 2.346214000000124,
+          "packed_bytes": 1049252,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 24.94231299999683,
+          "fold_cpu_ms": 24.94458700000024,
+          "restore_ms": 1.5688740000001644,
+          "restore_cpu_ms": 1.571336999999673,
+          "packed_bytes": 1049252,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 24.09229299999538,
+          "fold_cpu_ms": 24.094138000000598,
+          "restore_ms": 1.4642559999913374,
+          "restore_cpu_ms": 1.4659009999995476,
+          "packed_bytes": 1049252,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 24.09229299999538,
+        "fold_cpu_ms": 24.094138000000598,
+        "restore_ms": 1.5688740000001644,
+        "restore_cpu_ms": 1.571336999999673,
+        "packed_bytes": 1049252,
+        "packed_allocated_bytes": 1052672,
+        "restored_allocated_bytes": 1052672,
+        "bytes_verified": 1048914,
+        "file_hashes_verified": 1
+      }
+    },
+    {
+      "category": "precompressed_control",
+      "codec": "xz3",
+      "files": 1,
+      "source_bytes": 1048914,
+      "source_allocated_bytes": 1052672,
+      "trials": [
+        {
+          "fold_ms": 191.19444999999757,
+          "fold_cpu_ms": 191.19355400000072,
+          "restore_ms": 2.1097880000127134,
+          "restore_cpu_ms": 2.1125690000003416,
+          "packed_bytes": 1049028,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 197.08390099999917,
+          "fold_cpu_ms": 197.0823130000001,
+          "restore_ms": 1.7815340000026936,
+          "restore_cpu_ms": 1.7836610000001585,
+          "packed_bytes": 1049028,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 187.29795000000138,
+          "fold_cpu_ms": 187.2968740000003,
+          "restore_ms": 2.145572000003426,
+          "restore_cpu_ms": 2.1477399999998426,
+          "packed_bytes": 1049028,
+          "packed_allocated_bytes": 1052672,
+          "restored_allocated_bytes": 1052672,
+          "bytes_verified": 1048914,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 191.19444999999757,
+        "fold_cpu_ms": 191.19355400000072,
+        "restore_ms": 2.1097880000127134,
+        "restore_cpu_ms": 2.1125690000003416,
+        "packed_bytes": 1049028,
+        "packed_allocated_bytes": 1052672,
+        "restored_allocated_bytes": 1052672,
+        "bytes_verified": 1048914,
+        "file_hashes_verified": 1
+      }
+    },
+    {
+      "category": "json_log_fixture",
+      "codec": "gzip6",
+      "files": 1,
+      "source_bytes": 1388890,
+      "source_allocated_bytes": 1392640,
+      "trials": [
+        {
+          "fold_ms": 4.98580000000004,
+          "fold_cpu_ms": 4.985682000000047,
+          "restore_ms": 2.277892000009274,
+          "restore_cpu_ms": 2.279324999999943,
+          "packed_bytes": 54121,
+          "packed_allocated_bytes": 57344,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 5.084139000004484,
+          "fold_cpu_ms": 5.084188999999739,
+          "restore_ms": 1.9655609999915669,
+          "restore_cpu_ms": 1.9669220000002596,
+          "packed_bytes": 54121,
+          "packed_allocated_bytes": 57344,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 5.093913000010275,
+          "fold_cpu_ms": 5.0943739999995685,
+          "restore_ms": 3.1232649999992645,
+          "restore_cpu_ms": 2.9173690000003916,
+          "packed_bytes": 54121,
+          "packed_allocated_bytes": 57344,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 5.084139000004484,
+        "fold_cpu_ms": 5.084188999999739,
+        "restore_ms": 2.277892000009274,
+        "restore_cpu_ms": 2.279324999999943,
+        "packed_bytes": 54121,
+        "packed_allocated_bytes": 57344,
+        "restored_allocated_bytes": 1392640,
+        "bytes_verified": 1388890,
+        "file_hashes_verified": 1
+      }
+    },
+    {
+      "category": "json_log_fixture",
+      "codec": "xz3",
+      "files": 1,
+      "source_bytes": 1388890,
+      "source_allocated_bytes": 1392640,
+      "trials": [
+        {
+          "fold_ms": 25.147813000003794,
+          "fold_cpu_ms": 25.149721000000014,
+          "restore_ms": 3.0340499999965687,
+          "restore_cpu_ms": 3.0364970000000824,
+          "packed_bytes": 4716,
+          "packed_allocated_bytes": 8192,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 21.1144470000022,
+          "fold_cpu_ms": 21.116408000000142,
+          "restore_ms": 2.5906319999933203,
+          "restore_cpu_ms": 2.5926590000002747,
+          "packed_bytes": 4716,
+          "packed_allocated_bytes": 8192,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        },
+        {
+          "fold_ms": 20.604620000000295,
+          "fold_cpu_ms": 20.600435000000417,
+          "restore_ms": 3.0861590000057504,
+          "restore_cpu_ms": 3.0890440000002073,
+          "packed_bytes": 4716,
+          "packed_allocated_bytes": 8192,
+          "restored_allocated_bytes": 1392640,
+          "bytes_verified": 1388890,
+          "file_hashes_verified": 1
+        }
+      ],
+      "median": {
+        "fold_ms": 21.1144470000022,
+        "fold_cpu_ms": 21.116408000000142,
+        "restore_ms": 3.0340499999965687,
+        "restore_cpu_ms": 3.0364970000000824,
+        "packed_bytes": 4716,
+        "packed_allocated_bytes": 8192,
+        "restored_allocated_bytes": 1392640,
+        "bytes_verified": 1388890,
+        "file_hashes_verified": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sqlite": "3.46.1"
+  },
+  "files": 86,
+  "logical_bytes": 1652218,
+  "rows": [
+    {
+      "repeat": 0,
+      "initial_plain_bytes": 5500928,
+      "initial_elastic_bytes": 475136,
+      "checks": {
+        "isolation": true,
+        "tombstone": true,
+        "new_file_isolated": true,
+        "direct_execution": true,
+        "stale_refused": true,
+        "recreate": true,
+        "full_manifest_equivalence": true,
+        "precommit_exit": true,
+        "sqlite_integrity_before": true,
+        "postcommit_exit": true,
+        "sqlite_integrity_after": true,
+        "base_unchanged": true,
+        "traversal_refused": true,
+        "corrupt_overlay_refused": true
+      },
+      "scratch_bytes": 503808,
+      "normal_wall_ms": 54.62545499995031,
+      "normal_cpu_ms": 48.918969999999895,
+      "final_plain_bytes": 5505024,
+      "final_elastic_bytes": 528384
+    },
+    {
+      "repeat": 1,
+      "initial_plain_bytes": 5500928,
+      "initial_elastic_bytes": 475136,
+      "checks": {
+        "isolation": true,
+        "tombstone": true,
+        "new_file_isolated": true,
+        "direct_execution": true,
+        "stale_refused": true,
+        "recreate": true,
+        "full_manifest_equivalence": true,
+        "precommit_exit": true,
+        "sqlite_integrity_before": true,
+        "postcommit_exit": true,
+        "sqlite_integrity_after": true,
+        "base_unchanged": true,
+        "traversal_refused": true,
+        "corrupt_overlay_refused": true
+      },
+      "scratch_bytes": 503808,
+      "normal_wall_ms": 52.22720099982325,
+      "normal_cpu_ms": 46.51767200000001,
+      "final_plain_bytes": 5505024,
+      "final_elastic_bytes": 528384
+    },
+    {
+      "repeat": 2,
+      "initial_plain_bytes": 5500928,
+      "initial_elastic_bytes": 475136,
+      "checks": {
+        "isolation": true,
+        "tombstone": true,
+        "new_file_isolated": true,
+        "direct_execution": true,
+        "stale_refused": true,
+        "recreate": true,
+        "full_manifest_equivalence": true,
+        "precommit_exit": true,
+        "sqlite_integrity_before": true,
+        "postcommit_exit": true,
+        "sqlite_integrity_after": true,
+        "base_unchanged": true,
+        "traversal_refused": true,
+        "corrupt_overlay_refused": true
+      },
+      "scratch_bytes": 503808,
+      "normal_wall_ms": 57.299655999941024,
+      "normal_cpu_ms": 51.16546499999997,
+      "final_plain_bytes": 5505024,
+      "final_elastic_bytes": 528384
+    }
+  ]
+}

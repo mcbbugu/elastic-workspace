@@ -1,0 +1,26 @@
+# EW-006 / E04a: computation-state checkpoint and replay
+2026-12-13. Isolated Linux x86_64, Python 3.13.5, SQLite 3.46.1. No author Mac, user data, Codex or remote writes.
+
+## KA / ODC
+- Bazel remote cache: https://bazel.googlesource.com/bazel/+/refs/heads/error-details/site/docs/remote-caching.md — explicit action inputs and result reuse; not tested here.
+- Temporal durable execution: https://docs.temporal.io/durable-execution and https://docs.temporal.io/activity-definition — event history and retryable effects; activity may execute again when effect succeeds before acknowledgement; idempotency required. Not a Temporal benchmark.
+- SQLite atomic commit: https://www.sqlite.org/atomiccommit.html — transaction mechanism; no hardware durability inference from process exit.
+
+## Method and raw evidence
+`experiments/e04a.py` and `results/e04a-container.json`. 64 distinct-content real Python stdlib top-level files (1,577,678 bytes); filenames, lengths and SHA-256 recorded. Deterministic AST node-type counts and input digests, then a canonical digest of the current path-to-result map. Full reference recomputes every source; incremental path stores per-content result in SQLite FULL synchronous, DELETE journal, one commit per cache miss. Key includes declared analysis version, Python version and input SHA-256. It is not an automatic fingerprint of all tool/environment dependencies. No semantic source execution or AI call. Source read and hash, result validation, database open/write and final summary included in timed stages. Results exclude setup and pre-crash work, subprocess startup and initial scan. No common persistent result storage in full baseline; incremental DB retains historical values. Order alternated across three repeats, no controlled OS page-cache flush. CPU measures process CPU only. Cache allocation uses file st_blocks*512 after close; no peak, energy, RAM, physical SSD writes or filesystem overhead. Three repeats are exploratory, not statistical equivalence.
+
+Initial harness run aborted at the assertion expecting 48 unique cache records from 48 paths: real stdlib sample contained identical files. Fixture selection was corrected to use distinct digests. This is a test design failure, not a checkpoint failure. No data from aborted run included in final timings. The completed pilot exited successfully, with 3 actual checkpoint subprocess exits after committing 48 records; 15/15 full vs incremental result digests matched. Version change deliberately changes output version tag and invalidates all results; it is a test of declared version invalidation, not arbitrary implementation change detection. Stale path-only result differs from fresh result in all three repeats. Corrupt value with unchanged checksum detected and recomputed. Integrity check does not authenticate against a writer capable of altering both value and checksum. Removed paths disappear in aggregate; obsolete cache rows retained.
+
+| Stage | Hits | Misses | Full median wall ms | Incremental median wall ms | Full median CPU ms | Incremental median CPU ms | Cache bytes allocated |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Resume after 48 |48|16|254.944|78.733|254.913|54.299|81920|
+| Unchanged |64|0|254.401|4.380|254.360|4.381|81920|
+| 4 changed, 1 removed, 1 added |59|5|237.277|15.319|237.241|8.757|86016|
+| Declared version change |0|64|225.786|403.454|225.779|321.288|147456|
+| Corrupt value |63|1|256.408|6.084|256.374|4.628|147456|
+
+## External effect counterexample
+Separate simulated receiver DB and local receipt DB. Actual child exits after receiver commits but before local receipt (exit 74). Restart followed by another restart, each in separate child. Three repeats each of naive append and receiver-side unique operation key. Naive: 2 receiver effects and 1 local receipt each time. Deduplicating receiver: 1 receiver effect and 1 local receipt each time. No actual external services, money, network or real agent tasks; both DBs in same temporary directory, sequential retries only. Key is fixed for a single logical operation; payload conflicts, key expiration, external API guarantees, concurrent retries and loss of receiver storage not tested. Does not prove exactly-once across arbitrary services. A local checkpoint alone is insufficient to resolve uncertainty about an independently committed operation.
+
+## Findings / CYM / AR / CCP
+Version invalidation made incremental path ~1.79x slower, with persistent DB overhead. Unchanged warm reuse ~58.1x faster in this workload only, not AI performance. Recovery cost trades time against saved results and verification/storage costs. Distinguish deterministic result reuse, ambiguous external effect and semantic judgment validity. No new PTS architecture. E04a bounded pilot done, not actual Codex/agent conversation recovery. Next E04b: a small dependent evidence-processing workflow with cross-unit invalidation and changing requirements; compare exact dependency keys vs incomplete dependency tracking, check incorrect reuse and rework, preserve pending effect status. No calls to external AI; no user data. Public repo verified again with push=true, size=0, upload blocked. PTS main unchanged be3a861f6274491748c0b88fe838c131ce6b5dca. E05–E08 remain pending. End each phase with continue button.

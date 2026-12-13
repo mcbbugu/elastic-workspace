@@ -1,0 +1,3649 @@
+{
+  "environment": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.13.5"
+  },
+  "size_bytes": 8388608,
+  "repeat_count": 3,
+  "reads_per_run": 3,
+  "address_space_limit_bytes": 268435456,
+  "runs": [
+    {
+      "kind": "cheap_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 32.773604,
+        "cpu_ms": 35.308244
+      },
+      "fold": {
+        "wall_ms": 241.132479,
+        "cpu_ms": 239.995084
+      },
+      "idle_kib": {
+        "Rss": 21344,
+        "Pss": 16902,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 8.078712,
+            "cpu_ms": 8.002158
+          },
+          "verify": {
+            "wall_ms": 9.800022,
+            "cpu_ms": 12.016518
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33346,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21384,
+            "Pss": 16926,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.171233,
+            "cpu_ms": 7.975699
+          },
+          "verify": {
+            "wall_ms": 4.751912,
+            "cpu_ms": 4.012346
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33346,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21384,
+            "Pss": 16926,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.18343,
+            "cpu_ms": 8.007076
+          },
+          "verify": {
+            "wall_ms": 4.728538,
+            "cpu_ms": 3.996542
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33346,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21388,
+            "Pss": 16930,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 0
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 22.446364,
+        "cpu_ms": 23.548667
+      },
+      "fold": {
+        "wall_ms": 12.388847,
+        "cpu_ms": 6.162003
+      },
+      "idle_kib": {
+        "Rss": 13088,
+        "Pss": 8659,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.741315,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.498404,
+            "cpu_ms": 7.982059
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.818089,
+            "cpu_ms": 3.979397
+          },
+          "verify": {
+            "wall_ms": 5.574286,
+            "cpu_ms": 3.995732
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 4.263892,
+            "cpu_ms": 5.003384
+          },
+          "verify": {
+            "wall_ms": 5.246071,
+            "cpu_ms": 3.057872
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8671,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 0
+    },
+    {
+      "kind": "repeated",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 4.477317,
+        "cpu_ms": 3.911867
+      },
+      "fold": {
+        "wall_ms": 23.971755,
+        "cpu_ms": 23.987617
+      },
+      "idle_kib": {
+        "Rss": 13164,
+        "Pss": 8724,
+        "Anonymous": 7312,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 20389,
+      "process_peak_rss_kib": 29588,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 8.400617,
+            "cpu_ms": 7.885326
+          },
+          "verify": {
+            "wall_ms": 4.715088,
+            "cpu_ms": 4.000008
+          },
+          "live_kib": {
+            "Rss": 29636,
+            "Pss": 25171,
+            "Anonymous": 23736,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13220,
+            "Pss": 8755,
+            "Anonymous": 7320,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 8.520474,
+            "cpu_ms": 12.001325
+          },
+          "verify": {
+            "wall_ms": 5.014129,
+            "cpu_ms": 4.004384
+          },
+          "live_kib": {
+            "Rss": 29640,
+            "Pss": 25175,
+            "Anonymous": 23740,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13220,
+            "Pss": 8755,
+            "Anonymous": 7320,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.133398,
+            "cpu_ms": 7.997341
+          },
+          "verify": {
+            "wall_ms": 4.885169,
+            "cpu_ms": 4.002892
+          },
+          "live_kib": {
+            "Rss": 29644,
+            "Pss": 25179,
+            "Anonymous": 23744,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13224,
+            "Pss": 8759,
+            "Anonymous": 7324,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 0
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 54.480627,
+        "cpu_ms": 51.965638
+      },
+      "fold": {
+        "wall_ms": 0.003395,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21296,
+        "Pss": 16873,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001171,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.684442,
+            "cpu_ms": 4.002972
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.000992,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.685314,
+            "cpu_ms": 3.990704
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001082,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.708278,
+            "cpu_ms": 4.003443
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21308,
+            "Pss": 16885,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 0
+    },
+    {
+      "kind": "repeated",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 4.617984,
+        "cpu_ms": 6.988186
+      },
+      "fold": {
+        "wall_ms": 8.194033,
+        "cpu_ms": 3.4543
+      },
+      "idle_kib": {
+        "Rss": 13088,
+        "Pss": 8657,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.408755,
+            "cpu_ms": 2.690668
+          },
+          "verify": {
+            "wall_ms": 5.058194,
+            "cpu_ms": 4.101528
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8661,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.837617,
+            "cpu_ms": 4.024804
+          },
+          "verify": {
+            "wall_ms": 5.221946,
+            "cpu_ms": 3.976273
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.442053,
+            "cpu_ms": 4.009872
+          },
+          "verify": {
+            "wall_ms": 4.687458,
+            "cpu_ms": 3.984825
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8669,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 0
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13024,
+        "Pss": 8624,
+        "Anonymous": 7280,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 19.818966,
+        "cpu_ms": 19.98797
+      },
+      "fold": {
+        "wall_ms": 0.002383,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21268,
+        "Pss": 16845,
+        "Anonymous": 15480,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001101,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.207344,
+            "cpu_ms": 3.996302
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21272,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001062,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 6.031982,
+            "cpu_ms": 7.972415
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001292,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.635106,
+            "cpu_ms": 8.008468
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21280,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 0
+    },
+    {
+      "kind": "repeated",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 4.563634,
+        "cpu_ms": 3.972717
+      },
+      "fold": {
+        "wall_ms": 0.002714,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13084,
+        "Pss": 8655,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 4.535884,
+            "cpu_ms": 3.996222
+          },
+          "verify": {
+            "wall_ms": 4.769649,
+            "cpu_ms": 3.995731
+          },
+          "live_kib": {
+            "Rss": 29468,
+            "Pss": 25039,
+            "Anonymous": 23676,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8659,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 3.855699,
+            "cpu_ms": 4.007308
+          },
+          "verify": {
+            "wall_ms": 11.548722,
+            "cpu_ms": 14.397426
+          },
+          "live_kib": {
+            "Rss": 29468,
+            "Pss": 25039,
+            "Anonymous": 23676,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8663,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.600868,
+            "cpu_ms": 8.029699
+          },
+          "verify": {
+            "wall_ms": 5.151452,
+            "cpu_ms": 3.367701
+          },
+          "live_kib": {
+            "Rss": 29472,
+            "Pss": 25043,
+            "Anonymous": 23680,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 0
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 78.51201,
+        "cpu_ms": 75.896312
+      },
+      "fold": {
+        "wall_ms": 0.003335,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13108,
+        "Pss": 8681,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 56.141558,
+            "cpu_ms": 55.993718
+          },
+          "verify": {
+            "wall_ms": 4.727867,
+            "cpu_ms": 4.002611
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16873,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13116,
+            "Pss": 8689,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 56.453879,
+            "cpu_ms": 55.914061
+          },
+          "verify": {
+            "wall_ms": 4.738954,
+            "cpu_ms": 3.995841
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13116,
+            "Pss": 8689,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 54.375932,
+            "cpu_ms": 51.992979
+          },
+          "verify": {
+            "wall_ms": 5.419268,
+            "cpu_ms": 8.01008
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8693,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 0
+    },
+    {
+      "kind": "repeated",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 9.561069,
+        "cpu_ms": 11.826656
+      },
+      "fold": {
+        "wall_ms": 0.002935,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21280,
+        "Pss": 16851,
+        "Anonymous": 15488,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001212,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.186083,
+            "cpu_ms": 7.997902
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001302,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.997811,
+            "cpu_ms": 8.00319
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001022,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.966719,
+            "cpu_ms": 4.00136
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21292,
+            "Pss": 16863,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 0
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 62.023939,
+        "cpu_ms": 60.006726
+      },
+      "fold": {
+        "wall_ms": 187.205499,
+        "cpu_ms": 187.859744
+      },
+      "idle_kib": {
+        "Rss": 21372,
+        "Pss": 16930,
+        "Anonymous": 15488,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 7.631241,
+            "cpu_ms": 8.012984
+          },
+          "verify": {
+            "wall_ms": 4.834694,
+            "cpu_ms": 7.992334
+          },
+          "live_kib": {
+            "Rss": 37832,
+            "Pss": 33373,
+            "Anonymous": 31916,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21412,
+            "Pss": 16953,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.515711,
+            "cpu_ms": 8.015929
+          },
+          "verify": {
+            "wall_ms": 4.870327,
+            "cpu_ms": 3.988641
+          },
+          "live_kib": {
+            "Rss": 37832,
+            "Pss": 33373,
+            "Anonymous": 31916,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21412,
+            "Pss": 16953,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 8.34188,
+            "cpu_ms": 8.002239
+          },
+          "verify": {
+            "wall_ms": 4.922684,
+            "cpu_ms": 3.997033
+          },
+          "live_kib": {
+            "Rss": 37832,
+            "Pss": 33373,
+            "Anonymous": 31916,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21416,
+            "Pss": 16957,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 0
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 21.563191,
+        "cpu_ms": 23.373879
+      },
+      "fold": {
+        "wall_ms": 0.003595,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13084,
+        "Pss": 8657,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 19.363925,
+            "cpu_ms": 19.997174
+          },
+          "verify": {
+            "wall_ms": 4.758231,
+            "cpu_ms": 4.002001
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 19.33998,
+            "cpu_ms": 19.996614
+          },
+          "verify": {
+            "wall_ms": 4.787315,
+            "cpu_ms": 8.000926
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 18.962363,
+            "cpu_ms": 20.029312
+          },
+          "verify": {
+            "wall_ms": 4.705744,
+            "cpu_ms": 3.971496
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8669,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 0
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 73.57202,
+        "cpu_ms": 75.768753
+      },
+      "fold": {
+        "wall_ms": 8.421397,
+        "cpu_ms": 4.372238
+      },
+      "idle_kib": {
+        "Rss": 13112,
+        "Pss": 8683,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.550534,
+            "cpu_ms": 1.958832
+          },
+          "verify": {
+            "wall_ms": 5.310026,
+            "cpu_ms": 4.060468
+          },
+          "live_kib": {
+            "Rss": 21312,
+            "Pss": 16883,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8691,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.689759,
+            "cpu_ms": 3.997324
+          },
+          "verify": {
+            "wall_ms": 5.10926,
+            "cpu_ms": 4.02193
+          },
+          "live_kib": {
+            "Rss": 21312,
+            "Pss": 16883,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8691,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.530694,
+            "cpu_ms": 4.029331
+          },
+          "verify": {
+            "wall_ms": 5.076352,
+            "cpu_ms": 3.950494
+          },
+          "live_kib": {
+            "Rss": 21312,
+            "Pss": 16883,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13124,
+            "Pss": 8695,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 0
+    },
+    {
+      "kind": "repeated",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 28.550142,
+        "cpu_ms": 27.431822
+      },
+      "fold": {
+        "wall_ms": 9.238343,
+        "cpu_ms": 4.149148
+      },
+      "idle_kib": {
+        "Rss": 13088,
+        "Pss": 8657,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.686405,
+            "cpu_ms": 4.03541
+          },
+          "verify": {
+            "wall_ms": 4.789317,
+            "cpu_ms": 3.968301
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.696049,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.116891,
+            "cpu_ms": 7.982299
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.265153,
+            "cpu_ms": 4.003994
+          },
+          "verify": {
+            "wall_ms": 4.840292,
+            "cpu_ms": 4.003313
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8669,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 1
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 57.998218,
+        "cpu_ms": 56.104232
+      },
+      "fold": {
+        "wall_ms": 0.004256,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21296,
+        "Pss": 16873,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001122,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.198562,
+            "cpu_ms": 3.96146
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001221,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.880242,
+            "cpu_ms": 3.999937
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16877,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001102,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.860733,
+            "cpu_ms": 7.98912
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21308,
+            "Pss": 16885,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 1
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13024,
+        "Pss": 8624,
+        "Anonymous": 7280,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 61.479681,
+        "cpu_ms": 59.997967
+      },
+      "fold": {
+        "wall_ms": 227.639527,
+        "cpu_ms": 227.246613
+      },
+      "idle_kib": {
+        "Rss": 21364,
+        "Pss": 16922,
+        "Anonymous": 15480,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 7.750667,
+            "cpu_ms": 3.992396
+          },
+          "verify": {
+            "wall_ms": 5.034269,
+            "cpu_ms": 3.996463
+          },
+          "live_kib": {
+            "Rss": 37820,
+            "Pss": 33361,
+            "Anonymous": 31904,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21404,
+            "Pss": 16945,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.943632,
+            "cpu_ms": 8.005904
+          },
+          "verify": {
+            "wall_ms": 5.357645,
+            "cpu_ms": 3.98121
+          },
+          "live_kib": {
+            "Rss": 37824,
+            "Pss": 33365,
+            "Anonymous": 31908,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21404,
+            "Pss": 16945,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.592795,
+            "cpu_ms": 4.006467
+          },
+          "verify": {
+            "wall_ms": 6.636614,
+            "cpu_ms": 3.994439
+          },
+          "live_kib": {
+            "Rss": 37824,
+            "Pss": 33365,
+            "Anonymous": 31908,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21408,
+            "Pss": 16949,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 1
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 20.153145,
+        "cpu_ms": 19.954076
+      },
+      "fold": {
+        "wall_ms": 6.016668,
+        "cpu_ms": 2.809122
+      },
+      "idle_kib": {
+        "Rss": 13084,
+        "Pss": 8655,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.648729,
+            "cpu_ms": 4.026047
+          },
+          "verify": {
+            "wall_ms": 5.476782,
+            "cpu_ms": 3.996121
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16851,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8663,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.394583,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.861814,
+            "cpu_ms": 4.003573
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8663,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.348606,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.496851,
+            "cpu_ms": 8.0032
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 1
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 19.30592,
+        "cpu_ms": 19.98734
+      },
+      "fold": {
+        "wall_ms": 0.003905,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21272,
+        "Pss": 16849,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001051,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.812451,
+            "cpu_ms": 3.993948
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001282,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 6.282251,
+            "cpu_ms": 8.789997
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21280,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001152,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.997995,
+            "cpu_ms": 7.228381
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21284,
+            "Pss": 16861,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 1
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13036,
+        "Pss": 8636,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 69.880061,
+        "cpu_ms": 71.855524
+      },
+      "fold": {
+        "wall_ms": 6.381407,
+        "cpu_ms": 4.749619
+      },
+      "idle_kib": {
+        "Rss": 13116,
+        "Pss": 8687,
+        "Anonymous": 7296,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21256,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.417939,
+            "cpu_ms": 2.675575
+          },
+          "verify": {
+            "wall_ms": 6.324974,
+            "cpu_ms": 7.953126
+          },
+          "live_kib": {
+            "Rss": 21316,
+            "Pss": 16887,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13124,
+            "Pss": 8695,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.802545,
+            "cpu_ms": 4.004204
+          },
+          "verify": {
+            "wall_ms": 5.209568,
+            "cpu_ms": 3.992366
+          },
+          "live_kib": {
+            "Rss": 21316,
+            "Pss": 16887,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13124,
+            "Pss": 8695,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.607638,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.762984,
+            "cpu_ms": 7.992855
+          },
+          "live_kib": {
+            "Rss": 21316,
+            "Pss": 16887,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13128,
+            "Pss": 8699,
+            "Anonymous": 7308,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 1
+    },
+    {
+      "kind": "repeated",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13036,
+        "Pss": 8636,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 25.870347,
+        "cpu_ms": 23.777648
+      },
+      "fold": {
+        "wall_ms": 0.003365,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21284,
+        "Pss": 16855,
+        "Anonymous": 15492,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001162,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.819753,
+            "cpu_ms": 3.993798
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001011,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.724361,
+            "cpu_ms": 4.006607
+          },
+          "live_kib": {
+            "Rss": 21292,
+            "Pss": 16863,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21292,
+            "Pss": 16863,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001031,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.795838,
+            "cpu_ms": 3.979978
+          },
+          "live_kib": {
+            "Rss": 21292,
+            "Pss": 16863,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21296,
+            "Pss": 16867,
+            "Anonymous": 15504,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 1
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 23.045338,
+        "cpu_ms": 19.902655
+      },
+      "fold": {
+        "wall_ms": 0.003695,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13080,
+        "Pss": 8653,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 21.496983,
+            "cpu_ms": 23.887199
+          },
+          "verify": {
+            "wall_ms": 6.68152,
+            "cpu_ms": 8.019214
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8661,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 24.38185,
+            "cpu_ms": 23.981028
+          },
+          "verify": {
+            "wall_ms": 7.741264,
+            "cpu_ms": 9.672023
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8661,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 26.175057,
+            "cpu_ms": 27.768711
+          },
+          "verify": {
+            "wall_ms": 5.273673,
+            "cpu_ms": 3.981621
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16849,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8665,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 1
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 57.490589,
+        "cpu_ms": 55.990083
+      },
+      "fold": {
+        "wall_ms": 0.006159,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13104,
+        "Pss": 8677,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 59.055167,
+            "cpu_ms": 55.99515
+          },
+          "verify": {
+            "wall_ms": 5.878144,
+            "cpu_ms": 8.061597
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16873,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13112,
+            "Pss": 8685,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 59.699629,
+            "cpu_ms": 59.937234
+          },
+          "verify": {
+            "wall_ms": 8.893254,
+            "cpu_ms": 8.008047
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16873,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13112,
+            "Pss": 8685,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 63.811096,
+            "cpu_ms": 63.978591
+          },
+          "verify": {
+            "wall_ms": 4.748247,
+            "cpu_ms": 8.007547
+          },
+          "live_kib": {
+            "Rss": 21300,
+            "Pss": 16873,
+            "Anonymous": 15484,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13116,
+            "Pss": 8689,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 1
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 21.735204,
+        "cpu_ms": 23.919917
+      },
+      "fold": {
+        "wall_ms": 216.827591,
+        "cpu_ms": 215.968279
+      },
+      "idle_kib": {
+        "Rss": 21344,
+        "Pss": 16902,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 9.465599,
+            "cpu_ms": 7.987607
+          },
+          "verify": {
+            "wall_ms": 9.636771,
+            "cpu_ms": 11.967895
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33345,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21384,
+            "Pss": 16925,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.090185,
+            "cpu_ms": 12.456931
+          },
+          "verify": {
+            "wall_ms": 6.13955,
+            "cpu_ms": 3.567406
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33345,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21384,
+            "Pss": 16925,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.790137,
+            "cpu_ms": 11.969757
+          },
+          "verify": {
+            "wall_ms": 7.710838,
+            "cpu_ms": 7.9762
+          },
+          "live_kib": {
+            "Rss": 37804,
+            "Pss": 33345,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21388,
+            "Pss": 16929,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 1
+    },
+    {
+      "kind": "repeated",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 10.177169,
+        "cpu_ms": 8.012243
+      },
+      "fold": {
+        "wall_ms": 0.004166,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13084,
+        "Pss": 8655,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 4.616683,
+            "cpu_ms": 4.007909
+          },
+          "verify": {
+            "wall_ms": 5.273162,
+            "cpu_ms": 7.980887
+          },
+          "live_kib": {
+            "Rss": 29468,
+            "Pss": 25039,
+            "Anonymous": 23676,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8659,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 4.879361,
+            "cpu_ms": 8.033676
+          },
+          "verify": {
+            "wall_ms": 5.634495,
+            "cpu_ms": 4.137181
+          },
+          "live_kib": {
+            "Rss": 29468,
+            "Pss": 25039,
+            "Anonymous": 23676,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8663,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 4.62871,
+            "cpu_ms": 3.991355
+          },
+          "verify": {
+            "wall_ms": 7.40689,
+            "cpu_ms": 7.999985
+          },
+          "live_kib": {
+            "Rss": 29472,
+            "Pss": 25043,
+            "Anonymous": 23680,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 1
+    },
+    {
+      "kind": "repeated",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 9.933338,
+        "cpu_ms": 8.001518
+      },
+      "fold": {
+        "wall_ms": 25.789337,
+        "cpu_ms": 28.005973
+      },
+      "idle_kib": {
+        "Rss": 13168,
+        "Pss": 8728,
+        "Anonymous": 7316,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 20389,
+      "process_peak_rss_kib": 29592,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 9.847592,
+            "cpu_ms": 12.009787
+          },
+          "verify": {
+            "wall_ms": 5.345949,
+            "cpu_ms": 3.988861
+          },
+          "live_kib": {
+            "Rss": 29644,
+            "Pss": 25179,
+            "Anonymous": 23744,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13224,
+            "Pss": 8759,
+            "Anonymous": 7324,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 10.038429,
+            "cpu_ms": 11.915983
+          },
+          "verify": {
+            "wall_ms": 5.267393,
+            "cpu_ms": 3.991936
+          },
+          "live_kib": {
+            "Rss": 29644,
+            "Pss": 25179,
+            "Anonymous": 23744,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13224,
+            "Pss": 8759,
+            "Anonymous": 7324,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.393853,
+            "cpu_ms": 7.990191
+          },
+          "verify": {
+            "wall_ms": 4.757692,
+            "cpu_ms": 3.999517
+          },
+          "live_kib": {
+            "Rss": 29648,
+            "Pss": 25183,
+            "Anonymous": 23748,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13228,
+            "Pss": 8763,
+            "Anonymous": 7328,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 1
+    },
+    {
+      "kind": "repeated",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 5.049131,
+        "cpu_ms": 7.369942
+      },
+      "fold": {
+        "wall_ms": 0.002163,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21280,
+        "Pss": 16851,
+        "Anonymous": 15488,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001262,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.277218,
+            "cpu_ms": 3.953238
+          },
+          "live_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21284,
+            "Pss": 16855,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001062,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.236597,
+            "cpu_ms": 8.010652
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001122,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.907111,
+            "cpu_ms": 3.991214
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21292,
+            "Pss": 16863,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 2
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 21.598684,
+        "cpu_ms": 23.815703
+      },
+      "fold": {
+        "wall_ms": 0.003715,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21272,
+        "Pss": 16849,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001132,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.559465,
+            "cpu_ms": 4.034188
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001141,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.757757,
+            "cpu_ms": 3.993238
+          },
+          "live_kib": {
+            "Rss": 21276,
+            "Pss": 16853,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21280,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001071,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.374921,
+            "cpu_ms": 8.004192
+          },
+          "live_kib": {
+            "Rss": 21280,
+            "Pss": 16857,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21284,
+            "Pss": 16861,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 2
+    },
+    {
+      "kind": "repeated",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 4.825681,
+        "cpu_ms": 7.244105
+      },
+      "fold": {
+        "wall_ms": 0.004026,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13080,
+        "Pss": 8651,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 4.318593,
+            "cpu_ms": 4.009552
+          },
+          "verify": {
+            "wall_ms": 4.955082,
+            "cpu_ms": 3.995972
+          },
+          "live_kib": {
+            "Rss": 29464,
+            "Pss": 25035,
+            "Anonymous": 23672,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13084,
+            "Pss": 8655,
+            "Anonymous": 7292,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 4.884859,
+            "cpu_ms": 7.997712
+          },
+          "verify": {
+            "wall_ms": 5.263177,
+            "cpu_ms": 4.004744
+          },
+          "live_kib": {
+            "Rss": 29464,
+            "Pss": 25035,
+            "Anonymous": 23672,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8659,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 3.980514,
+            "cpu_ms": 4.000138
+          },
+          "verify": {
+            "wall_ms": 5.166544,
+            "cpu_ms": 4.000859
+          },
+          "live_kib": {
+            "Rss": 29468,
+            "Pss": 25039,
+            "Anonymous": 23676,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13092,
+            "Pss": 8663,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 2
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13024,
+        "Pss": 8624,
+        "Anonymous": 7280,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 36.927955,
+        "cpu_ms": 36.106897
+      },
+      "fold": {
+        "wall_ms": 0.003856,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13076,
+        "Pss": 8649,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21244,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 19.043693,
+            "cpu_ms": 19.996804
+          },
+          "verify": {
+            "wall_ms": 4.986499,
+            "cpu_ms": 8.00299
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16845,
+            "Anonymous": 15480,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13084,
+            "Pss": 8657,
+            "Anonymous": 7292,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 19.335383,
+            "cpu_ms": 20.000979
+          },
+          "verify": {
+            "wall_ms": 4.757761,
+            "cpu_ms": 3.999367
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16845,
+            "Anonymous": 15480,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13084,
+            "Pss": 8657,
+            "Anonymous": 7292,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 20.110006,
+            "cpu_ms": 20.020409
+          },
+          "verify": {
+            "wall_ms": 4.936645,
+            "cpu_ms": 3.979567
+          },
+          "live_kib": {
+            "Rss": 21272,
+            "Pss": 16845,
+            "Anonymous": 15480,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13088,
+            "Pss": 8661,
+            "Anonymous": 7296,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 2
+    },
+    {
+      "kind": "repeated",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 7.121049,
+        "cpu_ms": 8.011202
+      },
+      "fold": {
+        "wall_ms": 29.817251,
+        "cpu_ms": 31.989038
+      },
+      "idle_kib": {
+        "Rss": 13164,
+        "Pss": 8724,
+        "Anonymous": 7312,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 20389,
+      "process_peak_rss_kib": 29620,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 11.231504,
+            "cpu_ms": 12.013463
+          },
+          "verify": {
+            "wall_ms": 7.292131,
+            "cpu_ms": 7.958113
+          },
+          "live_kib": {
+            "Rss": 29640,
+            "Pss": 25175,
+            "Anonymous": 23740,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13220,
+            "Pss": 8755,
+            "Anonymous": 7320,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 9.347524,
+            "cpu_ms": 8.006785
+          },
+          "verify": {
+            "wall_ms": 5.206844,
+            "cpu_ms": 7.994707
+          },
+          "live_kib": {
+            "Rss": 29640,
+            "Pss": 25175,
+            "Anonymous": 23740,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13220,
+            "Pss": 8755,
+            "Anonymous": 7320,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 10.156658,
+            "cpu_ms": 11.99019
+          },
+          "verify": {
+            "wall_ms": 6.460003,
+            "cpu_ms": 4.020368
+          },
+          "live_kib": {
+            "Rss": 29644,
+            "Pss": 25179,
+            "Anonymous": 23744,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13224,
+            "Pss": 8759,
+            "Anonymous": 7324,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 2
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 57.439694,
+        "cpu_ms": 56.005395
+      },
+      "fold": {
+        "wall_ms": 10.834368,
+        "cpu_ms": 8.597661
+      },
+      "idle_kib": {
+        "Rss": 13112,
+        "Pss": 8683,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.571785,
+            "cpu_ms": 2.521957
+          },
+          "verify": {
+            "wall_ms": 4.860423,
+            "cpu_ms": 3.995662
+          },
+          "live_kib": {
+            "Rss": 21308,
+            "Pss": 16879,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8691,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.195179,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.478625,
+            "cpu_ms": 8.052693
+          },
+          "live_kib": {
+            "Rss": 21312,
+            "Pss": 16883,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8691,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.612065,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.772933,
+            "cpu_ms": 7.784836
+          },
+          "live_kib": {
+            "Rss": 21312,
+            "Pss": 16883,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13124,
+            "Pss": 8695,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 2
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 21.648898,
+        "cpu_ms": 23.786489
+      },
+      "fold": {
+        "wall_ms": 6.210675,
+        "cpu_ms": 4.64258
+      },
+      "idle_kib": {
+        "Rss": 13088,
+        "Pss": 8659,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21252,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.908933,
+            "cpu_ms": 2.714733
+          },
+          "verify": {
+            "wall_ms": 5.783215,
+            "cpu_ms": 7.984111
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.33111,
+            "cpu_ms": 3.997464
+          },
+          "verify": {
+            "wall_ms": 4.936455,
+            "cpu_ms": 3.993629
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13096,
+            "Pss": 8667,
+            "Anonymous": 7300,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.833361,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 7.292451,
+            "cpu_ms": 7.990983
+          },
+          "live_kib": {
+            "Rss": 21288,
+            "Pss": 16859,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8671,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 2
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13028,
+        "Pss": 8628,
+        "Anonymous": 7284,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 54.485083,
+        "cpu_ms": 55.981119
+      },
+      "fold": {
+        "wall_ms": 193.473007,
+        "cpu_ms": 191.978629
+      },
+      "idle_kib": {
+        "Rss": 21368,
+        "Pss": 16926,
+        "Anonymous": 15484,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 8.121255,
+            "cpu_ms": 8.046675
+          },
+          "verify": {
+            "wall_ms": 4.956954,
+            "cpu_ms": 3.946318
+          },
+          "live_kib": {
+            "Rss": 37824,
+            "Pss": 33365,
+            "Anonymous": 31908,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21408,
+            "Pss": 16949,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 6.989585,
+            "cpu_ms": 8.008608
+          },
+          "verify": {
+            "wall_ms": 4.728548,
+            "cpu_ms": 3.992446
+          },
+          "live_kib": {
+            "Rss": 37828,
+            "Pss": 33369,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21408,
+            "Pss": 16949,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.309076,
+            "cpu_ms": 8.004312
+          },
+          "verify": {
+            "wall_ms": 4.721228,
+            "cpu_ms": 3.996953
+          },
+          "live_kib": {
+            "Rss": 37828,
+            "Pss": 33369,
+            "Anonymous": 31912,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21412,
+            "Pss": 16953,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 2
+    },
+    {
+      "kind": "cheap_prng",
+      "mode": "compressed_ram",
+      "baseline_kib": {
+        "Rss": 13024,
+        "Pss": 8624,
+        "Anonymous": 7280,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 18.99459,
+        "cpu_ms": 15.989866
+      },
+      "fold": {
+        "wall_ms": 181.951285,
+        "cpu_ms": 180.013787
+      },
+      "idle_kib": {
+        "Rss": 21340,
+        "Pss": 16898,
+        "Anonymous": 15480,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8391174,
+      "process_peak_rss_kib": 37888,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 10.550714,
+            "cpu_ms": 11.967489
+          },
+          "verify": {
+            "wall_ms": 5.594946,
+            "cpu_ms": 4.563182
+          },
+          "live_kib": {
+            "Rss": 37796,
+            "Pss": 33337,
+            "Anonymous": 31904,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21380,
+            "Pss": 16921,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 8.123548,
+            "cpu_ms": 7.997942
+          },
+          "verify": {
+            "wall_ms": 5.063993,
+            "cpu_ms": 7.996691
+          },
+          "live_kib": {
+            "Rss": 37800,
+            "Pss": 33341,
+            "Anonymous": 31908,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21380,
+            "Pss": 16921,
+            "Anonymous": 15488,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        },
+        {
+          "restore": {
+            "wall_ms": 7.897985,
+            "cpu_ms": 7.995068
+          },
+          "verify": {
+            "wall_ms": 5.36709,
+            "cpu_ms": 8.00354
+          },
+          "live_kib": {
+            "Rss": 37800,
+            "Pss": 33341,
+            "Anonymous": 31908,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21384,
+            "Pss": 16925,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461"
+        }
+      ],
+      "expected_digest": "d6ed9a068bf13952471231748f248e1378a8046d7589de8f49bfbfd585e08461",
+      "repeat": 2
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "regenerate",
+      "baseline_kib": {
+        "Rss": 13036,
+        "Pss": 8636,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 58.098866,
+        "cpu_ms": 59.789303
+      },
+      "fold": {
+        "wall_ms": 0.003916,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 13112,
+        "Pss": 8685,
+        "Anonymous": 7296,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 21256,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 65.871917,
+            "cpu_ms": 64.309271
+          },
+          "verify": {
+            "wall_ms": 5.060979,
+            "cpu_ms": 7.659672
+          },
+          "live_kib": {
+            "Rss": 21308,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8693,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 62.902785,
+            "cpu_ms": 64.013943
+          },
+          "verify": {
+            "wall_ms": 5.686912,
+            "cpu_ms": 4.02837
+          },
+          "live_kib": {
+            "Rss": 21308,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13120,
+            "Pss": 8693,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 61.528628,
+            "cpu_ms": 63.735381
+          },
+          "verify": {
+            "wall_ms": 4.936195,
+            "cpu_ms": 4.003773
+          },
+          "live_kib": {
+            "Rss": 21308,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13124,
+            "Pss": 8697,
+            "Anonymous": 7308,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 2
+    },
+    {
+      "kind": "repeated",
+      "mode": "disk",
+      "baseline_kib": {
+        "Rss": 13036,
+        "Pss": 8636,
+        "Anonymous": 7292,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 4.439311,
+        "cpu_ms": 3.993498
+      },
+      "fold": {
+        "wall_ms": 6.607365,
+        "cpu_ms": 4.09498
+      },
+      "idle_kib": {
+        "Rss": 13092,
+        "Pss": 8661,
+        "Anonymous": 7296,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 8388608,
+      "disk_logical_bytes": 8388608,
+      "stored_payload_ram_bytes": 0,
+      "process_peak_rss_kib": 29440,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 2.528491,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.952408,
+            "cpu_ms": 8.022338
+          },
+          "live_kib": {
+            "Rss": 21292,
+            "Pss": 16861,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8669,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.992682,
+            "cpu_ms": 3.980635
+          },
+          "verify": {
+            "wall_ms": 5.00809,
+            "cpu_ms": 4.110101
+          },
+          "live_kib": {
+            "Rss": 21292,
+            "Pss": 16861,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13100,
+            "Pss": 8669,
+            "Anonymous": 7304,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        },
+        {
+          "restore": {
+            "wall_ms": 2.808194,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.751688,
+            "cpu_ms": 8.013976
+          },
+          "live_kib": {
+            "Rss": 21292,
+            "Pss": 16861,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 13104,
+            "Pss": 8673,
+            "Anonymous": 7308,
+            "Swap": 0
+          },
+          "digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5"
+        }
+      ],
+      "expected_digest": "5bf420964fc981f5250e80f3e75ed685baa3e09323cc7edfe8be3274216d1fc5",
+      "repeat": 2
+    },
+    {
+      "kind": "costly_prng",
+      "mode": "resident",
+      "baseline_kib": {
+        "Rss": 13032,
+        "Pss": 8632,
+        "Anonymous": 7288,
+        "Swap": 0
+      },
+      "initial_generation": {
+        "wall_ms": 56.6576,
+        "cpu_ms": 59.04538
+      },
+      "fold": {
+        "wall_ms": 0.004166,
+        "cpu_ms": 0.0
+      },
+      "idle_kib": {
+        "Rss": 21300,
+        "Pss": 16877,
+        "Anonymous": 15488,
+        "Swap": 0
+      },
+      "disk_allocated_bytes": 0,
+      "disk_logical_bytes": 0,
+      "stored_payload_ram_bytes": 8388608,
+      "process_peak_rss_kib": 21248,
+      "reads": [
+        {
+          "restore": {
+            "wall_ms": 0.001112,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.11634,
+            "cpu_ms": 3.775375
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001132,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 4.791712,
+            "cpu_ms": 7.983441
+          },
+          "live_kib": {
+            "Rss": 21304,
+            "Pss": 16881,
+            "Anonymous": 15492,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21308,
+            "Pss": 16885,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        },
+        {
+          "restore": {
+            "wall_ms": 0.001032,
+            "cpu_ms": 0.0
+          },
+          "verify": {
+            "wall_ms": 5.120386,
+            "cpu_ms": 4.019447
+          },
+          "live_kib": {
+            "Rss": 21308,
+            "Pss": 16885,
+            "Anonymous": 15496,
+            "Swap": 0
+          },
+          "after_kib": {
+            "Rss": 21312,
+            "Pss": 16889,
+            "Anonymous": 15500,
+            "Swap": 0
+          },
+          "digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2"
+        }
+      ],
+      "expected_digest": "01cabcd80ab585a87bafedc898765f2e1af77b727d4caa17e22abd1838c608c2",
+      "repeat": 2
+    }
+  ]
+}

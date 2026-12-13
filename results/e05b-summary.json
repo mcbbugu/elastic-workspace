@@ -1,0 +1,366 @@
+[
+  {
+    "budget": "normal",
+    "trace": "mixed",
+    "policy": "lru_disk",
+    "wall": 195.097,
+    "cpu": 183.74,
+    "writes": 11.0,
+    "peak_disk": 2.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.234,
+    "guard": 0,
+    "hit": 0,
+    "zip": 0,
+    "p95": 18.246,
+    "sources": {
+      "recipe": 26,
+      "disk": 10
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "mixed",
+    "policy": "fixed_compress",
+    "wall": 702.839,
+    "cpu": 680.751,
+    "writes": 11.0,
+    "peak_disk": 2.0,
+    "payloadmean": 2.919,
+    "model": 5.13,
+    "rss": 19.324,
+    "guard": 0,
+    "hit": 0,
+    "zip": 2,
+    "p95": 43.179,
+    "sources": {
+      "recipe": 25,
+      "disk": 9,
+      "zip": 2
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "mixed",
+    "policy": "adaptive",
+    "wall": 184.027,
+    "cpu": 174.194,
+    "writes": 9.0,
+    "peak_disk": 2.0,
+    "payloadmean": 2.919,
+    "model": 5.13,
+    "rss": 18.367,
+    "guard": 0,
+    "hit": 0,
+    "zip": 2,
+    "p95": 16.333,
+    "sources": {
+      "recipe": 27,
+      "disk": 7,
+      "zip": 2
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "shift",
+    "policy": "lru_disk",
+    "wall": 92.727,
+    "cpu": 89.106,
+    "writes": 2.0,
+    "peak_disk": 2.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 17.188,
+    "guard": 0,
+    "hit": 30,
+    "zip": 0,
+    "p95": 16.397,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "shift",
+    "policy": "fixed_compress",
+    "wall": 115.056,
+    "cpu": 116.023,
+    "writes": 1.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 5.125,
+    "rss": 18.895,
+    "guard": 0,
+    "hit": 30,
+    "zip": 0,
+    "p95": 16.812,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "shift",
+    "policy": "adaptive",
+    "wall": 74.732,
+    "cpu": 76.03,
+    "writes": 0.0,
+    "peak_disk": 0.0,
+    "payloadmean": 2.917,
+    "model": 5.125,
+    "rss": 17.234,
+    "guard": 0,
+    "hit": 30,
+    "zip": 0,
+    "p95": 15.574,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "compress_loop",
+    "policy": "lru_disk",
+    "wall": 132.786,
+    "cpu": 107.448,
+    "writes": 33.0,
+    "peak_disk": 2.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.164,
+    "guard": 0,
+    "hit": 0,
+    "zip": 0,
+    "p95": 6.125,
+    "sources": {
+      "recipe": 4,
+      "disk": 32
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "compress_loop",
+    "policy": "fixed_compress",
+    "wall": 318.084,
+    "cpu": 309.81,
+    "writes": 8.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.92,
+    "model": 5.13,
+    "rss": 20.008,
+    "guard": 0,
+    "hit": 0,
+    "zip": 24,
+    "p95": 28.507,
+    "sources": {
+      "recipe": 4,
+      "zip": 24,
+      "disk": 8
+    }
+  },
+  {
+    "budget": "normal",
+    "trace": "compress_loop",
+    "policy": "adaptive",
+    "wall": 135.046,
+    "cpu": 123.939,
+    "writes": 8.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.92,
+    "model": 5.13,
+    "rss": 18.734,
+    "guard": 0,
+    "hit": 0,
+    "zip": 24,
+    "p95": 6.352,
+    "sources": {
+      "recipe": 4,
+      "zip": 24,
+      "disk": 8
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "mixed",
+    "policy": "lru_disk",
+    "wall": 228.782,
+    "cpu": 227.431,
+    "writes": 5.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.203,
+    "guard": 0,
+    "hit": 0,
+    "zip": 0,
+    "p95": 17.568,
+    "sources": {
+      "recipe": 31,
+      "disk": 5
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "mixed",
+    "policy": "fixed_compress",
+    "wall": 230.675,
+    "cpu": 227.283,
+    "writes": 5.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.207,
+    "guard": 33,
+    "hit": 0,
+    "zip": 0,
+    "p95": 17.862,
+    "sources": {
+      "recipe": 31,
+      "disk": 5
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "mixed",
+    "policy": "adaptive",
+    "wall": 170.506,
+    "cpu": 166.855,
+    "writes": 6.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.203,
+    "guard": 14,
+    "hit": 0,
+    "zip": 0,
+    "p95": 15.38,
+    "sources": {
+      "recipe": 31,
+      "disk": 5
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "shift",
+    "policy": "lru_disk",
+    "wall": 79.8,
+    "cpu": 78.888,
+    "writes": 1.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 17.188,
+    "guard": 0,
+    "hit": 30,
+    "zip": 0,
+    "p95": 15.201,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "shift",
+    "policy": "fixed_compress",
+    "wall": 80.819,
+    "cpu": 78.555,
+    "writes": 1.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 17.188,
+    "guard": 3,
+    "hit": 30,
+    "zip": 0,
+    "p95": 15.274,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "shift",
+    "policy": "adaptive",
+    "wall": 70.642,
+    "cpu": 72.0,
+    "writes": 0.0,
+    "peak_disk": 0.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 17.18,
+    "guard": 2,
+    "hit": 30,
+    "zip": 0,
+    "p95": 13.686,
+    "sources": {
+      "recipe": 6,
+      "raw": 30
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "compress_loop",
+    "policy": "lru_disk",
+    "wall": 217.915,
+    "cpu": 197.346,
+    "writes": 17.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.168,
+    "guard": 0,
+    "hit": 0,
+    "zip": 0,
+    "p95": 20.124,
+    "sources": {
+      "recipe": 20,
+      "disk": 16
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "compress_loop",
+    "policy": "fixed_compress",
+    "wall": 203.786,
+    "cpu": 190.799,
+    "writes": 17.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.164,
+    "guard": 33,
+    "hit": 0,
+    "zip": 0,
+    "p95": 17.542,
+    "sources": {
+      "recipe": 20,
+      "disk": 16
+    }
+  },
+  {
+    "budget": "tight",
+    "trace": "compress_loop",
+    "policy": "adaptive",
+    "wall": 81.552,
+    "cpu": 73.359,
+    "writes": 8.0,
+    "peak_disk": 1.0,
+    "payloadmean": 2.917,
+    "model": 3.125,
+    "rss": 18.234,
+    "guard": 25,
+    "hit": 0,
+    "zip": 0,
+    "p95": 5.059,
+    "sources": {
+      "recipe": 28,
+      "disk": 8
+    }
+  }
+]
