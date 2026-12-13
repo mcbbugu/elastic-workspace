@@ -41,3 +41,6 @@ E05b complete: experiments/e05b.py, results/e05b-container.json, results/e05b-su
 
 ## Public authorization and persistence status
 Author explicitly authorized this repository to be public. The nine ZIPs passed CRC validation and their SHA-256 values are recorded in archive-manifest.sha256. Only the historical recovery text and selected reports have been transferred to GitHub; original archives, full source tree and raw measurements remain outside GitHub pending byte transfer. Next EW-010/E06a offline/online cost comparison, no Codex. Do not claim full remote recovery until all files are checked.
+
+## EW-010 checkpoint
+E06a executed finite-state simulation: four objects, five access traces, two budgets, four policies (40 runs). Every run replayed on true feasible graph, protected U never discarded, exact DP equals two endpoint-pair enumerations, infeasible request refused. Costs illustrative not measured; source and full traces in experiments/e06a.js and results/e06a-model.json. See results/E06a-report.md. Historical raw files still pending transfer. Next E06b empirical calibration and uncertainty sensitivity; then E07 crash/durability. No Codex, no real user data changes.

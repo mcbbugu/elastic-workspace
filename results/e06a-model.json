@@ -1,0 +1,5398 @@
+{
+  "schema": 1,
+  "model": {
+    "objects": [
+      {
+        "id": "A",
+        "size": 2,
+        "csize": 1,
+        "fold": 30,
+        "unzip": 10,
+        "write": 20,
+        "read": 10,
+        "regen": 40
+      },
+      {
+        "id": "B",
+        "size": 3,
+        "csize": 2,
+        "fold": 70,
+        "unzip": 20,
+        "write": 30,
+        "read": 20,
+        "regen": 150
+      },
+      {
+        "id": "C",
+        "size": 2,
+        "csize": 1,
+        "fold": 20,
+        "unzip": 10,
+        "write": 20,
+        "read": 10,
+        "regen": 30
+      },
+      {
+        "id": "U",
+        "size": 3,
+        "csize": 2,
+        "fold": 60,
+        "unzip": 20,
+        "write": 30,
+        "read": 20,
+        "regen": null
+      }
+    ],
+    "initial": "GGGD",
+    "traces": {
+      "mixed": "ABCUABACUBCA",
+      "shift": "AAABBBUUUCCC",
+      "cycle": "ABCABCABCABC",
+      "shared_prefix_A": "ABCUABAAAAAA",
+      "shared_prefix_U": "ABCUABUUUUUU"
+    },
+    "budgets": [
+      {
+        "name": "normal",
+        "steady": 5,
+        "peak": 7,
+        "disk": 5
+      },
+      {
+        "name": "tight",
+        "steady": 4,
+        "peak": 5,
+        "disk": 3
+      }
+    ],
+    "unit": "abstract weighted cost units, not ms; hold=2*RAM slots+disk slots per request",
+    "historyHeuristic": "3 times observed frequency weighted immediate restoration estimate",
+    "biased": "B regeneration estimated 15, actual 150"
+  },
+  "checks": [
+    {
+      "budget": "normal",
+      "states": 156,
+      "bruteAU": 74,
+      "dpAU": 74,
+      "pass": true
+    },
+    {
+      "budget": "tight",
+      "states": 76,
+      "bruteAU": 74,
+      "dpAU": 74,
+      "pass": true
+    }
+  ],
+  "refused": true,
+  "summary": [
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "offline",
+      "cost": 680,
+      "transition": 544,
+      "retention": 136,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "myopic",
+      "cost": 900,
+      "transition": 809,
+      "retention": 91,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "history",
+      "cost": 721,
+      "transition": 573,
+      "retention": 148,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "biased",
+      "cost": 818,
+      "transition": 685,
+      "retention": 133,
+      "peakM": 6,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "offline",
+      "cost": 338,
+      "transition": 242,
+      "retention": 96,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "myopic",
+      "cost": 338,
+      "transition": 242,
+      "retention": 96,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "history",
+      "cost": 428,
+      "transition": 290,
+      "retention": 138,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "biased",
+      "cost": 387,
+      "transition": 261,
+      "retention": 126,
+      "peakM": 6,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "offline",
+      "cost": 545,
+      "transition": 405,
+      "retention": 140,
+      "peakM": 6,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "myopic",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "history",
+      "cost": 581,
+      "transition": 423,
+      "retention": 158,
+      "peakM": 6,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "biased",
+      "cost": 903,
+      "transition": 767,
+      "retention": 136,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "offline",
+      "cost": 464,
+      "transition": 352,
+      "retention": 112,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "myopic",
+      "cost": 595,
+      "transition": 505,
+      "retention": 90,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "history",
+      "cost": 529,
+      "transition": 381,
+      "retention": 148,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "biased",
+      "cost": 564,
+      "transition": 422,
+      "retention": 142,
+      "peakM": 6,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "offline",
+      "cost": 475,
+      "transition": 373,
+      "retention": 102,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "myopic",
+      "cost": 569,
+      "transition": 485,
+      "retention": 84,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "history",
+      "cost": 557,
+      "transition": 421,
+      "retention": 136,
+      "peakM": 7,
+      "peakD": 5
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "biased",
+      "cost": 567,
+      "transition": 443,
+      "retention": 124,
+      "peakM": 6,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "offline",
+      "cost": 897,
+      "transition": 809,
+      "retention": 88,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "myopic",
+      "cost": 897,
+      "transition": 809,
+      "retention": 88,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "history",
+      "cost": 904,
+      "transition": 808,
+      "retention": 96,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "biased",
+      "cost": 904,
+      "transition": 808,
+      "retention": 96,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "offline",
+      "cost": 359,
+      "transition": 272,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "myopic",
+      "cost": 359,
+      "transition": 272,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "history",
+      "cost": 406,
+      "transition": 301,
+      "retention": 105,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "biased",
+      "cost": 406,
+      "transition": 301,
+      "retention": 105,
+      "peakM": 5,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "offline",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "myopic",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "history",
+      "cost": 995,
+      "transition": 891,
+      "retention": 104,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "biased",
+      "cost": 995,
+      "transition": 891,
+      "retention": 104,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "offline",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "myopic",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "history",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "biased",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "offline",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "myopic",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "history",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "biased",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3
+    }
+  ],
+  "rows": [
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "offline",
+      "cost": 680,
+      "transition": 544,
+      "retention": 136,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "DGGD",
+            "DRGD"
+          ],
+          "transition": 170,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "DRGR",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 60,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "DDGR",
+            "DRGR",
+            "DRGD"
+          ],
+          "transition": 50,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DGGD",
+            "DGRD"
+          ],
+          "transition": 31,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "DGRD",
+            "DGGD",
+            "RGGD"
+          ],
+          "transition": 11,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "myopic",
+      "cost": 900,
+      "transition": 809,
+      "retention": 91,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "RGGR"
+          ],
+          "transition": 40,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 181,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "B",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 180,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "history",
+      "cost": 721,
+      "transition": 573,
+      "retention": 148,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "RDGR"
+          ],
+          "transition": 10,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RDGR",
+            "DDGR",
+            "DRGR",
+            "DRGD"
+          ],
+          "transition": 70,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 10,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "DDGR",
+            "DRGR",
+            "DRGD"
+          ],
+          "transition": 50,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "mixed",
+      "policy": "biased",
+      "cost": 818,
+      "transition": 685,
+      "retention": 133,
+      "peakM": 6,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 180,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 180,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGRD"
+          ],
+          "transition": 0,
+          "retention": 11
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "offline",
+      "cost": 338,
+      "transition": 242,
+      "retention": 96,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGGR",
+            "GGRR"
+          ],
+          "transition": 30,
+          "retention": 10
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRR"
+          ],
+          "transition": 0,
+          "retention": 10
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "myopic",
+      "cost": 338,
+      "transition": 242,
+      "retention": 96,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGGR",
+            "GGRR"
+          ],
+          "transition": 30,
+          "retention": 10
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRR"
+          ],
+          "transition": 0,
+          "retention": 10
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "history",
+      "cost": 428,
+      "transition": 290,
+      "retention": 138,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "U",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 70,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DDGR",
+            "DDRR"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "C",
+          "states": [
+            "DDRR"
+          ],
+          "transition": 0,
+          "retention": 15
+        },
+        {
+          "request": "C",
+          "states": [
+            "DDRR"
+          ],
+          "transition": 0,
+          "retention": 15
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shift",
+      "policy": "biased",
+      "cost": 387,
+      "transition": 261,
+      "retention": 126,
+      "peakM": 6,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "U",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGR",
+            "DGGR",
+            "DGRR"
+          ],
+          "transition": 50,
+          "retention": 12
+        },
+        {
+          "request": "C",
+          "states": [
+            "DGRR"
+          ],
+          "transition": 0,
+          "retention": 12
+        },
+        {
+          "request": "C",
+          "states": [
+            "DGRR"
+          ],
+          "transition": 0,
+          "retention": 12
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "offline",
+      "cost": 545,
+      "transition": 405,
+      "retention": 140,
+      "peakM": 6,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "DGGD",
+            "DRGD"
+          ],
+          "transition": 170,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD",
+            "DRGD"
+          ],
+          "transition": 20,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD",
+            "DRGD"
+          ],
+          "transition": 20,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD",
+            "GRGD"
+          ],
+          "transition": 1,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "myopic",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "history",
+      "cost": 581,
+      "transition": 423,
+      "retention": 158,
+      "peakM": 6,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 11,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "cycle",
+      "policy": "biased",
+      "cost": 903,
+      "transition": 767,
+      "retention": 136,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGRD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 151,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGRD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 151,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGRD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 151,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "offline",
+      "cost": 464,
+      "transition": 352,
+      "retention": 112,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "DGGD",
+            "DRGD"
+          ],
+          "transition": 170,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "DRGR",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 60,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD",
+            "RGGD"
+          ],
+          "transition": 1,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "myopic",
+      "cost": 595,
+      "transition": 505,
+      "retention": 90,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "RGGR"
+          ],
+          "transition": 40,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 181,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "history",
+      "cost": 529,
+      "transition": 381,
+      "retention": 148,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "RDGR"
+          ],
+          "transition": 10,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RDGR",
+            "DDGR",
+            "DRGR",
+            "DRGD"
+          ],
+          "transition": 70,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 10,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_A",
+      "policy": "biased",
+      "cost": 564,
+      "transition": 422,
+      "retention": 142,
+      "peakM": 6,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 180,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        },
+        {
+          "request": "A",
+          "states": [
+            "RRGD"
+          ],
+          "transition": 0,
+          "retention": 13
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "offline",
+      "cost": 475,
+      "transition": 373,
+      "retention": 102,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "DGGD",
+            "DRGD"
+          ],
+          "transition": 170,
+          "retention": 11
+        },
+        {
+          "request": "C",
+          "states": [
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 30,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "DRGR",
+            "DRGD",
+            "RRGD"
+          ],
+          "transition": 60,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RRGD",
+            "GRGD"
+          ],
+          "transition": 1,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "myopic",
+      "cost": 569,
+      "transition": 485,
+      "retention": 84,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "RGGR"
+          ],
+          "transition": 40,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 181,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "history",
+      "cost": 557,
+      "transition": 421,
+      "retention": 136,
+      "peakM": 7,
+      "peakD": 5,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "DRGD",
+            "DRRD"
+          ],
+          "transition": 50,
+          "retention": 15
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRRD",
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 51,
+          "retention": 11
+        },
+        {
+          "request": "A",
+          "states": [
+            "DDGR",
+            "RDGR"
+          ],
+          "transition": 10,
+          "retention": 13
+        },
+        {
+          "request": "B",
+          "states": [
+            "RDGR",
+            "DDGR",
+            "DRGR",
+            "DRGD"
+          ],
+          "transition": 70,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DRGD",
+            "DRGR",
+            "DDGR"
+          ],
+          "transition": 50,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "DDGR"
+          ],
+          "transition": 0,
+          "retention": 11
+        }
+      ]
+    },
+    {
+      "budget": "normal",
+      "trace": "shared_prefix_U",
+      "policy": "biased",
+      "cost": 567,
+      "transition": 443,
+      "retention": 124,
+      "peakM": 6,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 150,
+          "retention": 13
+        },
+        {
+          "request": "C",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 31,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGR",
+            "RGGD",
+            "RRGD"
+          ],
+          "transition": 180,
+          "retention": 13
+        },
+        {
+          "request": "U",
+          "states": [
+            "RRGD",
+            "RGGD",
+            "RGGR"
+          ],
+          "transition": 21,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGGR"
+          ],
+          "transition": 0,
+          "retention": 10
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "offline",
+      "cost": 897,
+      "transition": 809,
+      "retention": 88,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "B",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 180,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "myopic",
+      "cost": 897,
+      "transition": 809,
+      "retention": 88,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "B",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 180,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "history",
+      "cost": 904,
+      "transition": 808,
+      "retention": 96,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 30,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 22,
+          "retention": 6
+        },
+        {
+          "request": "B",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 180,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "mixed",
+      "policy": "biased",
+      "cost": 904,
+      "transition": 808,
+      "retention": 96,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "RGGD",
+            "RGRD"
+          ],
+          "transition": 30,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 22,
+          "retention": 6
+        },
+        {
+          "request": "B",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 180,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "offline",
+      "cost": 359,
+      "transition": 272,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 60,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "myopic",
+      "cost": 359,
+      "transition": 272,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "B",
+          "states": [
+            "GRGD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 60,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "C",
+          "states": [
+            "GGRD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "history",
+      "cost": 406,
+      "transition": 301,
+      "retention": 105,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "CGGD",
+            "CRGD"
+          ],
+          "transition": 180,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "CRGD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "CRGD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "CRGD",
+            "CGGD",
+            "CGGR"
+          ],
+          "transition": 21,
+          "retention": 8
+        },
+        {
+          "request": "U",
+          "states": [
+            "CGGR"
+          ],
+          "transition": 0,
+          "retention": 8
+        },
+        {
+          "request": "U",
+          "states": [
+            "CGGR"
+          ],
+          "transition": 0,
+          "retention": 8
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGGR",
+            "CGGD",
+            "CGRD"
+          ],
+          "transition": 60,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGRD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGRD"
+          ],
+          "transition": 0,
+          "retention": 9
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shift",
+      "policy": "biased",
+      "cost": 406,
+      "transition": 301,
+      "retention": 105,
+      "peakM": 5,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "CGGD",
+            "CRGD"
+          ],
+          "transition": 180,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "CRGD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "CRGD"
+          ],
+          "transition": 0,
+          "retention": 11
+        },
+        {
+          "request": "U",
+          "states": [
+            "CRGD",
+            "CGGD",
+            "CGGR"
+          ],
+          "transition": 21,
+          "retention": 8
+        },
+        {
+          "request": "U",
+          "states": [
+            "CGGR"
+          ],
+          "transition": 0,
+          "retention": 8
+        },
+        {
+          "request": "U",
+          "states": [
+            "CGGR"
+          ],
+          "transition": 0,
+          "retention": 8
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGGR",
+            "CGGD",
+            "CGRD"
+          ],
+          "transition": 60,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGRD"
+          ],
+          "transition": 0,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "CGRD"
+          ],
+          "transition": 0,
+          "retention": 9
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "offline",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "myopic",
+      "cost": 983,
+      "transition": 891,
+      "retention": 92,
+      "peakM": 3,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "history",
+      "cost": 995,
+      "transition": 891,
+      "retention": 104,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "cycle",
+      "policy": "biased",
+      "cost": 995,
+      "transition": 891,
+      "retention": 104,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGRD",
+            "RGRD"
+          ],
+          "transition": 40,
+          "retention": 11
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGRD",
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 152,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "offline",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "myopic",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "history",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_A",
+      "policy": "biased",
+      "cost": 592,
+      "transition": 505,
+      "retention": 87,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "A",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 41,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        },
+        {
+          "request": "A",
+          "states": [
+            "RGGD"
+          ],
+          "transition": 0,
+          "retention": 7
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "offline",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "myopic",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "history",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    },
+    {
+      "budget": "tight",
+      "trace": "shared_prefix_U",
+      "policy": "biased",
+      "cost": 566,
+      "transition": 485,
+      "retention": 81,
+      "peakM": 4,
+      "peakD": 3,
+      "steps": [
+        {
+          "request": "A",
+          "states": [
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 40,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "C",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGRD"
+          ],
+          "transition": 31,
+          "retention": 7
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGRD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "A",
+          "states": [
+            "GGGR",
+            "GGGD",
+            "RGGD"
+          ],
+          "transition": 70,
+          "retention": 7
+        },
+        {
+          "request": "B",
+          "states": [
+            "RGGD",
+            "GGGD",
+            "GRGD"
+          ],
+          "transition": 151,
+          "retention": 9
+        },
+        {
+          "request": "U",
+          "states": [
+            "GRGD",
+            "GGGD",
+            "GGGR"
+          ],
+          "transition": 21,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        },
+        {
+          "request": "U",
+          "states": [
+            "GGGR"
+          ],
+          "transition": 0,
+          "retention": 6
+        }
+      ]
+    }
+  ]
+}
