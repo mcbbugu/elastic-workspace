@@ -1,0 +1,25 @@
+# EW-013 / E07b — Interruptible recovery and revision fencing
+
+2026-12-14. Recovered actual main 37334cae2032683342e533c1a76aa05cd60d355a and RESUME; PTS main a5e3984d79bd9a4dae17ef8105a48efce163a6f6 unchanged. Public repository authorized by author. No Codex, actual user files, system configuration or upstream changes.
+
+## KA
+SQLite transaction documentation https://sqlite.org/lang_transaction.html (BEGIN IMMEDIATE, isolation and rollback/error boundaries) and backup API https://sqlite.org/backup.html (snapshot backup and interrupted-copy risks) reviewed. Use SQLite rather than invent a transaction system. This prototype does not implement SQLite online backup API. Application version fencing is distinct from transactional atomicity.
+
+## Method
+Run `python -S experiments/e07b.py` in Linux with Python 3.13.5 and SQLite 3.46.1. 17 conditions x 3 independent temporary fixtures, 51 cases, 75 child processes. Each creates a 64 KiB random payload, stored as protected backup; original DB starts with a damaged payload and original digest. A separately stored HMAC-authenticated identity record binds object name, expected revision, size and SHA-256; the ephemeral key is in a separate file. All files share one physical filesystem/failure domain, no claim of physically independent backup or security against an attacker who controls key and data. No keys or raw fixture payloads in public results. Recovery authenticates backup, obtains BEGIN IMMEDIATE with synchronous FULL, checks revision under the write transaction, writes prefix and full payload, and commits. Revision 2 plus matching digest is an idempotent success. A newer differing revision 2 is rejected. Worker cap 256 MiB address space, 2 MiB file size, subprocess timeout 8s. Quota is an application-level payload limit, not filesystem ENOSPC. os._exit(77) simulates process death, not power cut. Parent reads SQLite state after child and checks SHA-256, stored digest, revision and integrity_check. Timing includes worker startup and is not a recovery SLA.
+
+## Results
+- 15 forced exits: five injection points (before transaction, after begin, after partial write, after full update, after commit), each x3. Precommit states unchanged, postcommit state complete. All 15 recover on retry, 3 postcommit retries return already completed, no second commit.
+- 6 quota refusals at 0 and 32768 bytes: rollback preserves prior DB state; all six recover after quota restored. 3 at exact payload quota succeed. Real journal/allocator headroom is not covered by this logical quota.
+- 18 fail-closed cases: 3 each backup corrupt/missing, manifest tampered/missing, key missing, authenticated wrong revision. Target unchanged. Refusal is not proof data can be recovered.
+- 3 pairs of separately launched recovery processes: each yields one commit and one idempotent return (no scheduling barrier, overlapping critical sections not guaranteed).
+- 3 stale recovery attempts following new revision 2 edit: newer bytes preserved. 3 negative controls with revision check disabled: old backup overwrites new edit, even with atomic transaction and authentic backup. Deliberately unsafe fixture-only path, never deploy.
+- Outcomes: 27 restored, 18 refused, 3 new edit preserved, 3 lost new edit in deliberate negative control. All assertions matched expected outcome; cannot call negative controls successful protection.
+- Normal quota_exact case allocation measured: 81920 bytes before (damaged 3-byte payload plus backup+identity+DB) and 180224 bytes after (full restored DB plus retained backup+identity), all three repeats. Not comparable to full original healthy dataset or physical SSD consumption; journal peak unmeasured. Median worker wall time 149.204295 ms, 3 repeats only.
+
+## Interpretation and limits
+Valid backup is not authorization to overwrite current state. Check identity, content, expected target generation and atomic publication together; preserve last trustworthy recovery route. HMAC key/manifest and backup were immutable during each worker; concurrent edits to those files and TOCTOU are not tested. A writer must obey monotonic revision rules; same-generation changes, lost database schema/revision authority, authenticated rollback, adversarial key compromise, real concurrent application editors and physical independent failure domains remain gaps. No proof of true ENOSPC, power loss, APFS, whole-workspace metadata or production recovery. No exact recovery peak measurement; separate process timing includes startup.
+
+CYM: enough bounded evidence to move to E08 integrated disposable workload instead of repeated fixture variants. Start with read-only classifier and explicit allowlist of reproducible assets, compare equal functionality and protection levels, charge retained backups, staging peaks, scanning, CPU, latency and re-creation; avoid claiming real Mac net gain. Keep E07 unresolved limitations as hard deployment blockers.
+
+Raw results: results/e07b-results.json.gz (51 rows, exact source and result blob identities verified against local output).
