@@ -1,0 +1,23 @@
+# EW-011 / E06b — measured cost calibration and prediction error
+
+Baseline 6ec35a3eaa62de84c9d1c19cbe812548c4592f3a. PTS main a5e3984d79bd9a4dae17ef8105a48efce163a6f6 unchanged on recheck. Public repository authorized for this project only. No Codex, upstream modifications, or real user-data changes.
+
+## Reproduction and evidence
+Run `python -S experiments/e06b.py /tmp/e06b-results.json` in an isolated environment. Standard library only. Historical raw data (196 operation samples including CPU and wall nanoseconds, fixture hashes, all 64 model runs and 1152 steps) is preserved losslessly as `results/e06b-results.json.gz`. Use `gzip -dc results/e06b-results.json.gz` to inspect. Actual Linux microbenchmarks are separate from the modeled schedule; rerun timing and protected random fixture hash will vary. Source SHA-256 9a57eef743143f736df0921efd060c45c32ffaa206ced8be7531be4c534098ab; uncompressed results SHA-256 8f00da2f04a762fb39378549599b2b8e9e5ca5baac1120bb185cf06e6e088725.
+
+Three objects, 64 KiB accounting slot, sizes 2/3/2 slots (448 KiB logical total). Compressed lengths 687/196674/131118 bytes; omit compression representation if slot count does not improve. U is a random protected fixture, regeneration prohibited in model. A/B regenerate deterministically. 7 measurements per eligible operation/phase; 196/196 content checks. Measured median B regeneration 496397 -> 4686818 ns (artificial PBKDF2 workload added, output unchanged); not naturally observed host drift. Writes include fsync, reads may be warm; hashing checks outside measured operation. No system pressure or actual runtime scheduler, no energy/physical write/power-loss claim. Drop modeled as 1 unit; retention charges hypothetical, not measured: scale 1 = 10000*memory slots+5000*disk slots per request, scale 10 multiplies by ten. Combined costs are ns-valued model units, NOT elapsed milliseconds. Phase switch halfway through each trace; model ground truth is phase medians, not live per-transition timings.
+
+## Model
+4 traces (18 requests each), 2 budgets (steady/peak/disk slots 4/7/4 and 3/5/2), 2 hold scales, 4 policies. Offline dynamic programming sees entire trace and both phase cost tables. Static uses phase 0 estimates, frequency heuristic; adaptive same heuristic but updates observed transition estimate via EWMA weight 0.5 from phase median feedback after each transition; myopic ignores frequency heuristic and retains initial cost estimates. No online algorithm sees future requests or explicit phase label for planning. All paths checked against same legal graph; every online modeled cost >= offline. Oracle exact only in this graph/model, not proven globally; no separately implemented oracle verifier in this unit. U never G; one-slot service impossible by capacity check, not actual crash or runtime refusal test. 19/12 states. All 64 runs satisfy modeled budgets and protected-state invariants.
+
+| Budget | Holding scale | Offline | Static | Adaptive | Myopic |
+|---|---:|---:|---:|---:|---:|
+| normal | 1 | 20060565 | 46549613 | 32178621 | 46683609 |
+| normal | 10 | 43612563 | 68193609 | 55262617 | 68193609 |
+| tight | 1 | 48638291 | 48638291 | 48638291 | 48638291 |
+| tight | 10 | 68888291 | 68888291 | 68888291 | 68888291 |
+
+Normal scale 1 adaptive reduces static modeled cost by 30.87%, still 60.41% above offline. At scale 10 reduction 18.96%. Tight all tie in this model; no universal claim that constraints always remove value of learning. Normal scale 1 late_B static/adaptive both 6123065, offline 2692993; after phase drift, adaptation cannot undo already incurred transition costs and observed feedback can arrive late. Adaptive estimate only learns executed transitions, not counterfactuals. No timing of calibration planner or measurement overhead included in modeled objective; sampling noise and trace generalization unknown. No product readiness.
+
+## KA and CYM
+Lykouris & Vassilvitskii 2018, Competitive Caching with Machine Learned Advice, https://proceedings.mlr.press/v80/lykouris18a.html (abstract inspected; robust prediction/online caching motivation, no theorem transferred). Chledowski et al. 2021, Robust Learning-Augmented Caching: An Experimental Study, https://proceedings.mlr.press/v139/chledowski21a.html (abstract inspected; prior art on robust fallback). This unit does not claim novelty for EWMA or optimal caching. Decision: E06b bounded preliminary complete; move to E07 failure/durability with non-regenerable data, transaction recovery, simulated quota exhaustion, corrupted payload and metadata, no real resource exhaustion. No architecture change. Real Mac/APFS, actual agent-state recovery, production workloads and energy remain open.
